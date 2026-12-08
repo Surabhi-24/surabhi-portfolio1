@@ -1,0 +1,405 @@
+
+/* =========================================
+   SURABHI S. WATWE | CYBERSECURITY GRC
+   HYBRID PORTFOLIO DESIGN
+========================================= */
+
+/* 1. GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --navy: #142332;
+    --navy-light: #20384B;
+    --ivory: #F7F7F2;
+    --white: #FFFFFF;
+    --text:#85CED1;
+    --muted: #71808C;
+    --border: #E3E8EA;
+    --blue: #85CED1;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--ivory);
+    color: var(--text);
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+/* 2. NAVIGATION BAR */
+
+header {
+    background: var(--navy);
+    padding: 22px 9%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--blue);
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #D8E3ED;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--blue);
+}
+
+/* 3. HERO SECTION */
+
+.hero {
+    min-height: 85vh;
+    background: var(--navy);
+    color: var(--white);
+
+    padding: 120px 12%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.icecream {
+    color: #83AFC4;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    max-width: 900px;
+    font-size: clamp(38px, 6vw, 66px);
+    line-height: 1.2;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.hero h2 {
+    color: var(--blue);
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.hero-desc {
+    max-width: 650px;
+    color: #C4D0DC;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+/* 4. HERO BUTTONS */
+
+.hero-bttn {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 27px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.primary-btn {
+    background: var(--blue);
+    color: var(--navy);
+}
+
+.primary-btn:hover {
+    background: var(--white);
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    border: 1px solid #8099AC;
+    color: var(--white);
+}
+
+.secondary-btn:hover {
+    background: var(--navy-light);
+    transform: translateY(-3px);
+}
+
+/* 5. GENERAL SECTIONS */
+
+.section {
+    max-width: 1250px;
+    margin: auto;
+    padding: 100px 12%;
+}
+
+.section .icecream {
+    color: #668FA5;
+}
+
+.section h2 {
+    color: var(--navy);
+    font-size: 36px;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.section > p:not(.icecream) {
+    max-width: 850px;
+    font-size: 15px;
+    color: #566673;
+}
+
+/* 6. ACHIEVEMENTS */
+
+.achievements {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 25px;
+    margin-top: 40px;
+    padding: 30px;
+    background: var(--white);
+    border-left: 4px solid var(--blue);
+    border-radius: 6px;
+}
+
+.achievements h3 {
+    color: var(--navy);
+    font-size: 28px;
+}
+
+.achievements h4 {
+    color: #547D92;
+    font-size: 19px;
+}
+
+.achievements p {
+    flex-basis: 100%;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* 7. SKILLS SECTION */
+
+.skill-group {
+    background: var(--white);
+    padding: 28px 32px;
+    margin-top: 22px;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--blue);
+    border-radius: 6px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.skill-group:hover {
+    transform: translateX(5px);
+    box-shadow: 0 8px 20px rgba(20, 35, 50, 0.06);
+}
+
+.skill-group h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.skill-group p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* 8. PROJECT CARDS */
+
+.project-card {
+    background: var(--white);
+    padding: 32px;
+    margin-top: 22px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(20, 35, 50, 0.08);
+    border-color: var(--blue);
+}
+
+.project-card h3 {
+    color: var(--navy);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #657581;
+    font-size: 14px;
+}
+
+.project-card span {
+    display: inline-block;
+    color: #547D92;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.project-status {
+    color: #A36B28 !important;
+    font-size: 12px !important;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+/* 9. CONTACT / FOOTER */
+
+.footer {
+    background: var(--navy);
+    color: var(--white);
+    padding: 85px 12% 30px;
+}
+
+.footer .icecream {
+    color: #83AFC4;
+}
+
+.footer h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.footer > p:not(.icecream) {
+    max-width: 700px;
+    color: #C4D0DC;
+    font-size: 14px;
+}
+
+.social-links {
+    display: flex;
+    gap: 30px;
+    margin: 35px 0 60px;
+}
+
+.social-links a {
+    color: var(--blue);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--white);
+}
+
+.copyright {
+    border-top: 1px solid #465665;
+    padding-top: 20px;
+    font-size: 12px !important;
+    color: #AABBCD !important;
+}
+
+/* 10. RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px 6%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 85px 7%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
+    .section {
+        padding: 75px 7%;
+    }
+
+    .section h2 {
+        font-size: 29px;
+    }
+
+    .achievements {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footer {
+        padding: 70px 7% 25px;
+    }
+
+    .footer h2 {
+        font-size: 30px;
+    }
+}
+
+/* 11. SMALL MOBILE SCREENS */
+
+@media (max-width: 400px) {
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-bttn {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
